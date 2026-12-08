@@ -841,7 +841,6 @@ Good entries should have a clear reason to exist. They should help people build,
 - [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) - Few-shot voice cloning and text-to-speech toolkit with cross-language inference and voice fine-tuning. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/bilibili/GPT-SoVITS?style=social)
 - [Voicebox](https://github.com/jamiepine/voicebox) - Local-first AI voice studio to clone voices, generate speech in multiple languages, and dictate text locally. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/jamiepine/voicebox?style=social)
 - [Voice-Pro](https://github.com/abus-aikorea/voice-pro) - Multilingual AI speech recognition, text-to-speech, and zero-shot voice cloning WebUI. GPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/abus-aikorea/voice-pro?style=social)
-- [VoiceStudio](https://github.com/debpalash/VoiceStudio) - Local-first voice platform for multi-engine text-to-speech, voice cloning and design, video dubbing, and dictation. ![GitHub stars](https://img.shields.io/github/stars/debpalash/VoiceStudio?style=social)
 
 #### 3D & Creative Tools
 
