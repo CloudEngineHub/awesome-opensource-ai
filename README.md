@@ -635,6 +635,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [MarketMirror](https://github.com/DarkWorldCoder/market-mirror) - Local MCP server and CLI, built on MiroFish and CAMEL-AI OASIS, that tests ads, prices, emails and sales pitches on simulated buyers built from interviewed personas, then backtests the results against real ad data. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/DarkWorldCoder/market-mirror?style=social)
 - [LobbyStack](https://github.com/lobbystack/lobbystack) - Self-hostable AI receptionist that answers business phone calls on OpenAI GPT-Live, books appointments in Google Calendar, Cal.com or Calendly, transfers urgent calls, and exposes an MCP server. MIT license. ![GitHub stars](https://img.shields.io/github/stars/lobbystack/lobbystack?style=social)
 - [NVIDIA NOCA](https://github.com/NVIDIA/NOCA) - Open computer-use agent and CLI from NVIDIA for running desktop, browser, and terminal workflows on isolated target machines. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/NVIDIA/NOCA?style=social)
+- [Stagehand](https://github.com/browserbase/stagehand) - SDK for building browser agents that extract data and interact with websites through natural-language actions, with TypeScript, Python, and Go support. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/browserbase/stagehand?style=social)
 
 #### Agent Memory & State
 
