@@ -255,6 +255,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Pocket TTS](https://github.com/kyutai-labs/pocket-tts) - Lightweight text-to-speech engine optimized for CPU inference with low latency and streaming support. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/kyutai-labs/pocket-tts?style=social)
 - [transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) - C/C++ speech-to-text inference library running 16+ model families on the ggml runtime with GPU acceleration. ![GitHub stars](https://img.shields.io/github/stars/handy-computer/transcribe.cpp?style=social)
 - [Moonshine](https://github.com/moonshine-ai/moonshine) - Open-source on-device voice AI toolkit for low-latency speech-to-text, intent recognition, and text-to-speech. ![GitHub stars](https://img.shields.io/github/stars/moonshine-ai/moonshine?style=social)
+- [OmniVoice](https://github.com/k2-fsa/OmniVoice) - Zero-shot voice cloning and text-to-speech model supporting 600+ languages from the k2-fsa team. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/k2-fsa/OmniVoice?style=social)
+- [FireRedTTS3](https://github.com/FireRedTeam/FireRedTTS3) - Multilingual and multi-dialect voice cloning model with instruction-guided voice design and speech editing. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/FireRedTeam/FireRedTTS3?style=social)
 
 ---
 
@@ -289,6 +291,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) - Custom Swift and Metal inference engine that runs Gemma 4 26B-A4B in about 2 GB of RAM on Apple Silicon Macs (including 8 GB models) via SSD weight streaming, with a native Mac app, CLI, and OpenAI-compatible local server. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/drumih/turbo-fieldfare?style=social)
 - [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) - MLX-based inference server for Apple Silicon with OpenAI- and Anthropic-compatible APIs, continuous batching, prompt caching, and tool-call and reasoning parsers for coding agents, plus a CLI and native macOS app. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/raullenchai/Rapid-MLX?style=social)
 - [Locals](https://github.com/Generated-Computers/Locals) - MLX inference server for running many agents at once on Apple Silicon, with Metal kernels built for small batches, tool calls constrained by a grammar on the GPU, and OpenAI-, Anthropic-, and Ollama-compatible APIs. ![GitHub stars](https://img.shields.io/github/stars/Generated-Computers/Locals?style=social)
+- [Zinc](https://github.com/zolotukhin/zinc) - Local LLM inference engine written in Zig targeting AMD GPUs and Apple Silicon. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/zolotukhin/zinc?style=social)
 
 #### High-performance Serving & API Servers
 
@@ -328,6 +331,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Weave Router](https://github.com/weave-os/router) - Self-hostable drop-in proxy for the Anthropic Messages, OpenAI Chat Completions and Gemini APIs that picks a model for each request with an on-box embedder; supports BYOK and OTLP traces and works with Claude Code, Codex, opencode and pi. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/weave-os/router?style=social)
 - [Ollama Herd](https://github.com/geeks-accelerator/ollama-herd) - Self-hosted router that spreads LLM, embedding, image and speech-to-text requests across machines running Ollama or mlx_lm.server, choosing a node per request by memory fit, thermal state, queue depth and loaded models. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/geeks-accelerator/ollama-herd?style=social)
 - [Respan Gateway](https://github.com/respanai/respan-gateway) - Self-hosted AI gateway in Rust that translates across OpenAI, Anthropic, and Gemini APIs (including realtime voice between OpenAI Realtime and Gemini Live), with routing, fallbacks, server-side MCP tool loops, and Rust plugin hooks. MIT/Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/respanai/respan-gateway?style=social)
+- [Moss](https://github.com/usemoss/moss) - Low-latency LLM inference engine with built-in retrieval for voice, web, and long-running agents, exposing Python, TypeScript, and OpenAI-compatible APIs. BSD-2-Clause licensed. ![GitHub stars](https://img.shields.io/github/stars/usemoss/moss?style=social)
 
 #### Additional Inference Engines
 
@@ -410,6 +414,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [harness9](https://github.com/ZhangShenao/harness9) - Embeddable Go SDK for a tool-calling agent loop with streaming events, context cancellation, and concurrent tool execution, also shipped as an HTTP/SSE server and a macOS desktop app. ![GitHub stars](https://img.shields.io/github/stars/ZhangShenao/harness9?style=social)
 - [Jiva](https://github.com/KarmaloopAI/Jiva) - Autonomous AI agent for the terminal and cloud with a two-agent general mode, a code-optimized single-loop engine with LSP feedback, MCP server support, and a built-in deterministic benchmark. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/KarmaloopAI/Jiva?style=social)
 - [FreeHand](https://github.com/microsoft/FreeHand) - Minimalist agent harness from Microsoft built around a single bash tool, short system prompt, and model-managed context. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/microsoft/FreeHand?style=social)
+- [Agent Development Kit for Java (Google)](https://github.com/google/adk-java) - Code-first Java toolkit for building, evaluating, and deploying AI agents and multi-agent workflows. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/google/adk-java?style=social)
 
 #### Multi-Agent Orchestration
 
@@ -526,6 +531,8 @@ Good entries should have a clear reason to exist. They should help people build,
 
 - [Lightkeeper](https://github.com/Light5566/claude-lightkeeper) - MIT-licensed plugin for Claude Code, Hermes Agent, and Codex that keeps a Markdown map of a codebase outside the repo and uses agent hooks so the agent reads the note that owns a file before editing it. ![GitHub stars](https://img.shields.io/github/stars/Light5566/claude-lightkeeper?style=social)
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted shared memory, document search, and code intelligence for AI agents, with symbol lookup, caller queries, change impact, and memories linked to code. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ClickHouse/loom?style=social)
+- [Repowise](https://github.com/repowise-dev/repowise) - Codebase index for coding agents that surfaces callers, tests, git history, performance data, and errors without opening full files. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/repowise-dev/repowise?style=social)
+- [Knolo](https://github.com/HiveForensics-AI/knolo-core) - Local-first framework for packing verifiable, digest-pinned Knowledge Images that AI agents mount and share over MCP without a vector database. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/HiveForensics-AI/knolo-core?style=social)
 
 #### Autonomous Coding Agents
 
@@ -662,6 +669,7 @@ Good entries should have a clear reason to exist. They should help people build,
 
 ---
 - [Xenon](https://github.com/xianyu-sheng/Xenon) - Verifiable terminal coding agent combining an append-only evidence hash chain, a single deterministic verification gate, and a manual-verification checklist for what it could not check (multi-provider, MCP-ready, MIT). ![GitHub stars](https://img.shields.io/github/stars/xianyu-sheng/Xenon?style=social)
+- [Agent Beacon](https://github.com/Asymptote-Labs/agent-beacon) - Cross-harness memory layer written in Go that persists and refines context across AI coding agents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Asymptote-Labs/agent-beacon?style=social)
 
 
 ## 5. Retrieval-Augmented Generation (RAG) & Knowledge
@@ -780,6 +788,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [AgentSearch MCP](https://github.com/agentsearchhq-coder/agentsearch-mcp) - MCP server that gives AI agents live web search, URL-to-Markdown extraction, and JavaScript page rendering through one npx-installable tool server, with keyless free search and pay-per-call extract/render. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/agentsearchhq-coder/agentsearch-mcp?style=social)
 - [Spider](https://github.com/spider-rs/spider) - Concurrent web crawler and scraper in Rust that streams pages as they arrive, launches headless Chrome only on pages that need JavaScript, and exports pages as Markdown or JSON for RAG pipelines. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/spider-rs/spider?style=social)
 - [firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) - Official MCP server exposing Firecrawl web search, scraping, crawling, site mapping, document parsing, and browser interaction to MCP clients over stdio or Streamable HTTP, with support for self-hosted Firecrawl instances via FIRECRAWL_API_URL. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/firecrawl/firecrawl-mcp-server?style=social)
+- [Moli](https://github.com/lexmount/moli) - Lightweight headless browser written in Rust built for AI agent web automation and page extraction. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/lexmount/moli?style=social)
 
 #### Document Conversion & Preprocessing
 
@@ -861,6 +870,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) - Few-shot voice cloning and text-to-speech toolkit with cross-language inference and voice fine-tuning. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/bilibili/GPT-SoVITS?style=social)
 - [Voicebox](https://github.com/jamiepine/voicebox) - Local-first AI voice studio to clone voices, generate speech in multiple languages, and dictate text locally. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/jamiepine/voicebox?style=social)
 - [Voice-Pro](https://github.com/abus-aikorea/voice-pro) - Multilingual AI speech recognition, text-to-speech, and zero-shot voice cloning WebUI. GPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/abus-aikorea/voice-pro?style=social)
+- [VoiceStudio](https://github.com/debpalash/VoiceStudio) - Local voice cloning, voice design, video dubbing, dictation, transcription, and audiobook creation studio supporting 646 languages. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/debpalash/VoiceStudio?style=social)
 
 #### 3D & Creative Tools
 
@@ -1048,6 +1058,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted AI gateway in Rust with OpenAI-, Anthropic-, and Gemini-compatible APIs, SSO, hard spend budgets, fallbacks, an MCP portal, and live request logs, with no paid edition. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/logicplanes/kaeso?style=social)
 - [Verovo](https://github.com/roy-tong/Verovo) - Local-first AI agent spend verifier that audits Claude Code, Codex, Cursor, OpenCode, and OTel traces offline to detect cache-miss/retry burn and reconcile provider bills. ![GitHub stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=social)
 - [gputaskman](https://github.com/shanselman/gputaskman) - Cross-platform GPU task manager showing per-process VRAM, utilization, and local LLM KV-cache metrics across NVIDIA, AMD, and Intel GPUs. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/shanselman/gputaskman?style=social)
+- [Token Monitor](https://github.com/Javis603/token-monitor) - Local-first desktop app with multi-device sync for tracking token usage, costs, rate limits, and sessions across 59+ AI coding tools. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Javis603/token-monitor?style=social)
 
 #### Guardrails & Safety Tools
 
@@ -1170,6 +1181,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Strix](https://github.com/usestrix/strix) - Autonomous AI-powered penetration testing agent that identifies vulnerabilities and validates them with proof-of-concept exploits. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/usestrix/strix?style=social)
 - [ARTEX](https://github.com/BaaRai/ARTEX) - Self-hosted, model-agnostic multi-agent penetration testing system that runs security tools and binds findings to verified asset and HTTP evidence. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/BaaRai/ARTEX?style=social)
 - [Shannon](https://github.com/KeygraphHQ/shannon) - Autonomous AI penetration tester for web applications and APIs that inspects source code and executes exploits to confirm real vulnerabilities. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/KeygraphHQ/shannon?style=social)
+- [DeepZero](https://github.com/416rehman/DeepZero) - Automated vulnerability research framework that parses, decompiles, and analyzes Windows kernel drivers for exploitable IOCTLs using AI agents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/416rehman/DeepZero?style=social)
 
 
 #### Responsible AI Development
@@ -1422,12 +1434,14 @@ Good entries should have a clear reason to exist. They should help people build,
 - [AudioSmith](https://github.com/hehehai/AudioSmith) - Local macOS Apple Silicon (MLX) voice studio and MCP server for text-to-speech, voice cloning, multi-speaker stories, audiobooks, video dubbing, and transcription. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/hehehai/AudioSmith?style=social)
 - [VoxtMini](https://github.com/hehehai/VoxtMini) - Local macOS Apple Silicon voice input app using on-device speech and language models (MLX) to transcribe, translate, and rewrite text at the cursor in any app. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/hehehai/VoxtMini?style=social)
 - [Anarlog](https://github.com/fastrepl/anarlog) - Local-first, bot-free AI meeting notepad built in Rust and GPUI with local SQLite storage and bring-your-own-key model support. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/fastrepl/anarlog?style=social)
+- [OpenWhispr](https://github.com/OpenWhispr/openwhispr) - Cross-platform voice-to-text dictation desktop app supporting local Parakeet and Whisper models alongside BYOK cloud providers. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/OpenWhispr/openwhispr?style=social)
 
 #### Agent & Voice Infrastructure
 
 - [Speech to Speech](https://github.com/huggingface/speech-to-speech) - Low-latency, fully modular voice-agent pipeline integrating voice activity detection, speech-to-text, LLMs, and text-to-speech via an OpenAI Realtime-compatible WebSocket API. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/huggingface/speech-to-speech?style=social)
 - [LiveKit Agents](https://github.com/livekit/agents) - Framework for building realtime voice AI agents with WebRTC transport, STT-LLM-TTS pipelines, and production-grade orchestration. Used by Salesforce Agentforce and Tesla. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/livekit/agents?style=social)
 - [Pipecat](https://github.com/pipecat-ai/pipecat) - Open-source framework for voice and multimodal conversational AI. Build real-time voice agents with support for speech-to-text, LLMs, text-to-speech, and live video. BSD-2-Clause licensed. ![GitHub stars](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=social)
+- [AI Native Call Center](https://github.com/rasonyang/ai-native-callcenter) - Self-hosted API-first AI call center built on FreeSWITCH and SIP trunks with realtime voice models and live human handoff. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/rasonyang/ai-native-callcenter?style=social)
 
 ---
 
@@ -1536,6 +1550,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [CopilotKit](https://github.com/CopilotKit/CopilotKit) - Best-in-class SDK for building full-stack agentic applications, Generative UI, and chat applications. Creators of the AG-UI Protocol adopted by Google, LangChain, AWS, and Microsoft. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/CopilotKit/CopilotKit?style=social)
 - [json-render](https://github.com/vercel-labs/json-render) - Generative UI framework for rendering dynamic, type-safe interfaces from structured JSON streamed by LLMs and agents. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/vercel-labs/json-render?style=social)
 - [UI SDK](https://github.com/vercel-labs/ui) - Open-source library of accessible UI behaviors and state primitives designed for AI agents building and driving interactive interfaces. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/vercel-labs/ui?style=social)
+- [OpenUI](https://github.com/thesysdev/openui) - Open standard and TypeScript component libraries for rendering structured generative UI from LLM outputs. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/thesysdev/openui?style=social)
 
 #### CLI Tools & API Clients
 
