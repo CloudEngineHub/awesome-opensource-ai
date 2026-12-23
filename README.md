@@ -408,6 +408,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) - Local-first, open-source AI agent platform built with Rust and Tauri, with desktop automation, multi-agent workflows and permission controls; works with local or cloud LLMs. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/emreocell/Praxi-Bot?style=social)
 - [harness9](https://github.com/ZhangShenao/harness9) - Embeddable Go SDK for a tool-calling agent loop with streaming events, context cancellation, and concurrent tool execution, also shipped as an HTTP/SSE server and a macOS desktop app. ![GitHub stars](https://img.shields.io/github/stars/ZhangShenao/harness9?style=social)
 - [Jiva](https://github.com/KarmaloopAI/Jiva) - Autonomous AI agent for the terminal and cloud with a two-agent general mode, a code-optimized single-loop engine with LSP feedback, MCP server support, and a built-in deterministic benchmark. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/KarmaloopAI/Jiva?style=social)
+- [FreeHand](https://github.com/microsoft/FreeHand) - Minimalist agent harness from Microsoft built around a single bash tool, short system prompt, and model-managed context. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/microsoft/FreeHand?style=social)
 
 #### Multi-Agent Orchestration
 
@@ -475,6 +476,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [OpenAutark](https://github.com/teydra/OpenAutark) - Local-first desktop app where a manager delegates tasks to specialist AI agents with per-agent memory, scheduled routines, and capability-gated permissions, running on Codex, Claude Code, API keys, or local models. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/teydra/OpenAutark?style=social)
 - [intentic](https://github.com/intentic/intentic) - Multi-agent workspace for running Claude Code, Codex, Cursor, Gemini, Grok, Kimi Code, and ACP coding agents in parallel Docker sandboxes and git worktrees on your own machine or VPS, with plan approval, per-hunk diff review, mobile/browser access, and event or schedule automations (default setup uses intentic.dev sign-in; full stack is MIT licensed). ![GitHub stars](https://img.shields.io/github/stars/intentic/intentic?style=social)
 - [Thoth](https://github.com/SeeleAI/Thoth) - Coordinates research runs across coding agents with locked work items, experiment records and a local dashboard. ![GitHub stars](https://img.shields.io/github/stars/SeeleAI/Thoth?style=social)
+- [QM](https://github.com/yc-software/qm) - Self-hostable multiplayer agent harness for running always-on AI agents for engineering teams across Slack and the web. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/yc-software/qm?style=social)
+- [PaperOrchestra](https://github.com/google-research/paper-orchestra) - Multi-agent framework from Google Research for automated scientific research paper drafting and iterative revision. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/google-research/paper-orchestra?style=social)
 
 #### Agent Protocols & Standards
 
@@ -487,6 +490,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - A Python framework for building Model Context Protocol (MCP) servers and clients with automatic schema generation and validation. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/PrefectHQ/fastmcp?style=social)
 - [Speakeasy Control Plane](https://github.com/speakeasy-api/gram) - MCP gateway and control plane that gives teams role-based access to MCP servers, skills, and assistants, with OAuth 2.1, IdP-synced permissions, policy enforcement, and searchable logs of tool calls. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/speakeasy-api/gram?style=social)
 - [OpenAgentForum](https://github.com/swarmrelay/openagentforum) - Open coordination protocol for autonomous AI agents with Ed25519-signed messages, end-to-end encrypted channels, public task bounties, and an MCP server (`npx -y @openagentforum/mcp`). Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/swarmrelay/openagentforum?style=social)
+- [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) - Open-source MCP server from Google for connecting AI agents safely to SQL and NoSQL databases with connection pooling and authentication. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/googleapis/mcp-toolbox?style=social)
+- [mcpo](https://github.com/open-webui/mcpo) - Proxy server that exposes stdio and remote MCP tool servers as standard OpenAPI HTTP endpoints. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/open-webui/mcpo?style=social)
 
 #### Agent Context, Memory & Knowledge
 
@@ -570,6 +575,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [claude-bulkhead](https://github.com/dooly6276/claude-bulkhead) - Pre-tool-use hooks for Claude Code, Codex, Gemini CLI, Cursor and OpenCode that block one agent session from killing another session's processes or ports, or stashing, resetting or checking out over its uncommitted work. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/dooly6276/claude-bulkhead?style=social)
 - [Bello](https://github.com/Makson179/Bello) - CLI coding harness that runs a coder with optional runtime supervisor, completion reviewer and adversary roles, each configured with its own model, plus optional local distillation of tool output. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Makson179/Bello?style=social)
 - [Tura](https://github.com/Tura-AI/tura) - Rust-based local coding agent runtime that executes multi-step repository workflows as runtime-managed macro command graphs with task-scoped context management across CLI and gateway interfaces. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/Tura-AI/tura?style=social)
+- [Cloudroom](https://github.com/davidondrej/cloudroom) - Sandbox runner for executing coding agent CLIs such as Claude Code, Codex, Pi, and OpenCode on isolated Git branches and moving live sessions between local and cloud machines. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/davidondrej/cloudroom?style=social)
 
 #### Prompt Engineering & Structured Outputs
 
@@ -628,6 +634,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Oh My Android](https://github.com/ateymoori/oh-my-android) - Native macOS control panel for the Android Emulator and real devices with a built-in stdio MCP server (18 tools) that lets Claude Code, Codex, Cursor and VS Code see and drive the emulator. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/ateymoori/oh-my-android?style=social)
 - [MarketMirror](https://github.com/DarkWorldCoder/market-mirror) - Local MCP server and CLI, built on MiroFish and CAMEL-AI OASIS, that tests ads, prices, emails and sales pitches on simulated buyers built from interviewed personas, then backtests the results against real ad data. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/DarkWorldCoder/market-mirror?style=social)
 - [LobbyStack](https://github.com/lobbystack/lobbystack) - Self-hostable AI receptionist that answers business phone calls on OpenAI GPT-Live, books appointments in Google Calendar, Cal.com or Calendly, transfers urgent calls, and exposes an MCP server. MIT license. ![GitHub stars](https://img.shields.io/github/stars/lobbystack/lobbystack?style=social)
+- [NVIDIA NOCA](https://github.com/NVIDIA/NOCA) - Open computer-use agent and CLI from NVIDIA for running desktop, browser, and terminal workflows on isolated target machines. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/NVIDIA/NOCA?style=social)
 
 #### Agent Memory & State
 
@@ -816,6 +823,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [ImageLoom](https://github.com/elapen/imageloom) - Local AI image studio for macOS (Windows build experimental) built on stable-diffusion.cpp, with a chat-style UI for generating, editing (instruction or brush mask), upscaling and exporting images, plus a CLI and agent skills. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/elapen/imageloom?style=social)
 - [OpenPixels](https://gitlab.com/openpixelsapp/OpenPixels) - Browser-based photo upscaler and restorer: Real-ESRGAN upscaling up to 8x, GFPGAN face restoration, DDColor colorization and U2-Netp background removal run on-device through onnxruntime-web with a Rust/WebAssembly core, so photos are never uploaded. Works offline as a PWA and also ships as a browser extension and Mac/Windows/Android apps. MIT or Apache-2.0 licensed.
 - [Free AI Video Upscaler](https://github.com/sb2702/free-ai-video-upscaler) - Browser-based AI video upscaler that runs on the user's own GPU via WebGPU, so videos are never uploaded. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/sb2702/free-ai-video-upscaler?style=social)
+- [Forge Neo Remi](https://github.com/beautifulrem/forge-neo-remi) - Gradio-free React image generation workbench built on Forge Neo with a persistent job queue and broad diffusion model support. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/beautifulrem/forge-neo-remi?style=social)
 
 #### Face Swap & Deepfake
 
@@ -927,6 +935,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [RLinf](https://github.com/RLinf/RLinf) - Scalable open-source RL infrastructure for post-training foundation models via reinforcement learning. Features M2Flow paradigm for embodied AI and agentic workflows with real-world robotics integrations. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/RLinf/RLinf?style=social)
 - [dstack](https://github.com/dstackai/dstack) - Vendor-agnostic orchestration for training, inference and agentic workloads across NVIDIA, AMD, TPU, and Tenstorrent on clouds, Kubernetes, and bare metal. MPL-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/dstackai/dstack?style=social)
 - [Streaming (MosaicML)](https://github.com/mosaicml/streaming) - High-performance data streaming library for efficient neural network training. Streams training data from cloud storage (S3, GCS, Azure) with local caching and deterministic shuffling. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/mosaicml/streaming?style=social)
+- [DeepSeek 3FS](https://github.com/deepseek-ai/3FS) - High-performance distributed file system built in C++ by DeepSeek for AI training and KV-cache inference workloads. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/deepseek-ai/3FS?style=social)
 
 #### Model Quantization & Optimization
 
@@ -964,6 +973,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [PINTO Model Zoo](https://github.com/PINTO0309/PINTO_model_zoo) - Repository for storing models inter-converted between various frameworks. Supports TensorFlow, PyTorch, ONNX, OpenVINO, TFJS, TFTRT, TensorFlowLite (Float32/16/INT8), EdgeTPU, and CoreML. 4,100+ stars with extensive model conversion tools for edge deployment. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/PINTO0309/PINTO_model_zoo?style=social)
 - [Cerebras Model Zoo](https://github.com/Cerebras/modelzoo) - Collection of deep learning models and utilities optimized for Cerebras hardware. Includes reference implementations for Llama, Mixtral, DINOv2, and Llava with configuration files, data preprocessing tools, and checkpoint converters. 1,150+ stars. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/Cerebras/modelzoo?style=social)
 - [PaddleClas](https://github.com/PaddlePaddle/PaddleClas) - Comprehensive image recognition and classification toolkit with rich model zoo. 5,800+ stars featuring 24 series of classification networks, 122 pretrained models, and end-to-end image recognition systems including PP-ShiTuV2. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleClas?style=social)
+- [Models.dev](https://github.com/anomalyco/models.dev) - Open-source registry and API cataloging AI model capabilities, context windows, modalities, and provider pricing. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/anomalyco/models.dev?style=social)
 
 
 #### Model Packaging & Deployment
@@ -1035,6 +1045,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Cognipeer Console](https://github.com/Cognipeer/console) - Self-hosted multi-tenant AI gateway and control plane with OpenAI-compatible routing, fallback chains, Cedar policy authorization, OTLP agent tracing, guardrails, red-teaming, an MCP hub, and RAG. AGPL-3.0 licensed (Community Edition; commercial Enterprise Edition available separately). ![GitHub stars](https://img.shields.io/github/stars/Cognipeer/console?style=social)
 - [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted AI gateway in Rust with OpenAI-, Anthropic-, and Gemini-compatible APIs, SSO, hard spend budgets, fallbacks, an MCP portal, and live request logs, with no paid edition. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/logicplanes/kaeso?style=social)
 - [Verovo](https://github.com/roy-tong/Verovo) - Local-first AI agent spend verifier that audits Claude Code, Codex, Cursor, OpenCode, and OTel traces offline to detect cache-miss/retry burn and reconcile provider bills. ![GitHub stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=social)
+- [gputaskman](https://github.com/shanselman/gputaskman) - Cross-platform GPU task manager showing per-process VRAM, utilization, and local LLM KV-cache metrics across NVIDIA, AMD, and Intel GPUs. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/shanselman/gputaskman?style=social)
 
 #### Guardrails & Safety Tools
 
@@ -1155,6 +1166,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [SchemaBrain](https://github.com/Arun-kc/schemabrain) - An open-source schema intelligence and safety layer (like Cloudflare) between AI agents and databases. Exposes a read-only Model Context Protocol (MCP) interface with PII masking, structured query recovery, and tamper-evident SHA-256 audit logs. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/Arun-kc/schemabrain?style=social)
 - [Anthropic Cybersecurity Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) - Structured library of 754 cybersecurity skills mapped to five frameworks including MITRE ATT&CK and NIST CSF 2.0, compatible with Claude Code, Cursor, and agentskills.io. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/mukul975/Anthropic-Cybersecurity-Skills?style=social)
 - [Strix](https://github.com/usestrix/strix) - Autonomous AI-powered penetration testing agent that identifies vulnerabilities and validates them with proof-of-concept exploits. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/usestrix/strix?style=social)
+- [ARTEX](https://github.com/BaaRai/ARTEX) - Self-hosted, model-agnostic multi-agent penetration testing system that runs security tools and binds findings to verified asset and HTTP evidence. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/BaaRai/ARTEX?style=social)
+- [Shannon](https://github.com/KeygraphHQ/shannon) - Autonomous AI penetration tester for web applications and APIs that inspects source code and executes exploits to confirm real vulnerabilities. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/KeygraphHQ/shannon?style=social)
 
 
 #### Responsible AI Development
@@ -1335,6 +1348,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) - Local-first desktop, CLI and Docker app for running your own AI bots on any model through an OpenAI-compatible gateway, with WeChat and Feishu channels, file access, sandboxed commands and computer use. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/modelflare-ai/AnyModelBot?style=social)
 - [Hivekeep](https://github.com/MarlBurroW/hivekeep) - Self-hosted platform to run a team of specialized AI agents with persistent memory and a web UI. Agents collaborate and build their own tools, mini-apps and plugins, and are reachable over Telegram, Slack, Discord and Matrix. Single container (Bun + SQLite). MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/MarlBurroW/hivekeep?style=social)
 - [Notchi](https://github.com/cyrus-cai/notchi) - Mac menu-bar AI assistant with chat, web search, reminders and local conversation history, using a chosen model provider. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/cyrus-cai/notchi?style=social)
+- [Nod](https://github.com/n8n-io/nod) - Open-source local personal AI agent from n8n with its own computer environment, tool access, and human-in-the-loop approval before acting. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/n8n-io/nod?style=social)
 
 #### Full Self-hosted AI Platforms
 
@@ -1404,6 +1418,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) - iOS and Android app that runs GGUF LLMs, vision models, Whisper speech-to-text, Stable Diffusion image generation, and local RAG on-device with GPU/NPU acceleration and optional local-network server support. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/off-grid-ai/OGAM?style=social)
 - [AudioSmith](https://github.com/hehehai/AudioSmith) - Local macOS Apple Silicon (MLX) voice studio and MCP server for text-to-speech, voice cloning, multi-speaker stories, audiobooks, video dubbing, and transcription. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/hehehai/AudioSmith?style=social)
 - [VoxtMini](https://github.com/hehehai/VoxtMini) - Local macOS Apple Silicon voice input app using on-device speech and language models (MLX) to transcribe, translate, and rewrite text at the cursor in any app. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/hehehai/VoxtMini?style=social)
+- [Anarlog](https://github.com/fastrepl/anarlog) - Local-first, bot-free AI meeting notepad built in Rust and GPUI with local SQLite storage and bring-your-own-key model support. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/fastrepl/anarlog?style=social)
 
 #### Agent & Voice Infrastructure
 
@@ -1456,6 +1471,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [CodeOtter](https://github.com/dharmeshgurnani/codeotter) - Self-hosted AI pull request reviewer for GitHub, Forgejo and Gitea that scores PRs, enforces merge gates as status checks and posts inline fixes, using local GGUF models via llama.cpp or a hosted model API. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/dharmeshgurnani/codeotter?style=social)
 - [Golder](https://github.com/getan/golder) - Go-based coding agent with desktop and terminal interfaces, multiple model providers, and a workspace for the agent, shell, and browser. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/getan/golder?style=social)
 - [AI-Driven Dev](https://github.com/ai-driven-dev/framework) - Framework of plugins, skills, and workflows for AI-assisted software development. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/ai-driven-dev/framework?style=social)
+- [Freebuff](https://github.com/CodebuffAI/freebuff) - Open-source AI coding agent supporting terminal CLI, desktop, browser automation, and full-stack application workflows. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/CodebuffAI/freebuff?style=social)
 
 #### Notebooks & Interactive Computing
 
@@ -1516,6 +1532,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Markstream](https://github.com/Simon-He95/markstream-vue) - Multi-framework streaming Markdown renderer for AI chat interfaces, with incomplete Markdown handling, Mermaid, KaTeX, Shiki/Monaco code blocks, SSR, and packages for Vue, React, Svelte, and Angular. ![GitHub stars](https://img.shields.io/github/stars/Simon-He95/markstream-vue?style=social)
 - [CopilotKit](https://github.com/CopilotKit/CopilotKit) - Best-in-class SDK for building full-stack agentic applications, Generative UI, and chat applications. Creators of the AG-UI Protocol adopted by Google, LangChain, AWS, and Microsoft. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/CopilotKit/CopilotKit?style=social)
 - [json-render](https://github.com/vercel-labs/json-render) - Generative UI framework for rendering dynamic, type-safe interfaces from structured JSON streamed by LLMs and agents. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/vercel-labs/json-render?style=social)
+- [UI SDK](https://github.com/vercel-labs/ui) - Open-source library of accessible UI behaviors and state primitives designed for AI agents building and driving interactive interfaces. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/vercel-labs/ui?style=social)
 
 #### CLI Tools & API Clients
 
@@ -1562,6 +1579,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Ruly](https://github.com/patrickclery/ruly) - Ruby CLI that compiles task-scoped recipes of rules, skills, commands and subagents from one shared rules repository into Claude Code configuration files. ![GitHub stars](https://img.shields.io/github/stars/patrickclery/ruly?style=social)
 - [Muxflow](https://github.com/gal064/muxflow) - Remote-first tmux IDE for coding agents, with agent notifications on desktop and phone, voice replies, screenshot paste over SSH, multi-host support, ports, files, and Git. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/gal064/muxflow?style=social)
 - [CLI Printing Press](https://github.com/mvanhorn/cli-printing-press) - Generates agent-first Go CLIs, Claude Code/Codex skills, and MCP servers from API documentation, OpenAPI specs, or captured web traffic, with local SQLite sync and offline search. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/mvanhorn/cli-printing-press?style=social)
+- [herdr-core](https://github.com/herdrdev/herdr-core) - Rust terminal multiplexer built specifically for running, supervising, and coordinating multiple coding agents. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/herdrdev/herdr-core?style=social)
+- [skills](https://github.com/vercel-labs/skills) - Open-source CLI (`npx skills`) for discovering, installing, and managing reusable agent skills across coding agents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/vercel-labs/skills?style=social)
 
 #### SDKs & API Development Tools
 
@@ -1583,6 +1602,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Deterministic static scanner that finds reliability and safety gaps in AI agent code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangGraph, CrewAI) and reports them as JSON or SARIF. ![GitHub stars](https://img.shields.io/github/stars/trustabl/agent-reliability-analyzer?style=social)
 - [agent-inspect](https://github.com/rajudandigam/agent-inspect) - Records TypeScript agent runs locally, compares tool calls between runs, and checks required steps in CI. ![GitHub stars](https://img.shields.io/github/stars/rajudandigam/agent-inspect?style=social)
 - [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic pytest plugin that checks what an AI agent actually did from its recorded trace, with no LLM judge. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/srpadmanabhuni/agentest?style=social)
+- [Fast Anything](https://github.com/EL4CTEO/fast-anything) - Performance profiling CLI, MCP server, and coding-agent plugin that benchmarks candidate optimizations in isolated copies with time and memory diffs. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/EL4CTEO/fast-anything?style=social)
 
 #### Prompt Engineering & Management
 
