@@ -860,6 +860,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [CutVoke](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor with a built-in MCP server, so AI agents such as Claude Code, Codex or Cursor and people edit the same non-destructive multi-track timeline. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/frankShan001/CutVoke?style=social)
 - [ultrafast](https://github.com/ultrafastmov/ultrafast) - GPU video engine built for AI agents to drive through its MCP server and skill: a video is a JSON document of footage, text, shapes, captions, charts and 3D that the agent checks, previews as frames and exports to MP4, WebM, ProRes or GIF. Dual MIT/Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ultrafastmov/ultrafast?style=social)
 - [MagoStudio](https://github.com/MagoStudio/MagoStudio) - Desktop AI video studio for script-to-video production with storyboards and consistent scenes, or footage transformation, using local GPU rendering. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/MagoStudio/MagoStudio?style=social)
+- [rea-video](https://github.com/JuneYaooo/rea-video) - Video analysis tool for breaking down shots and producing structured VIDEO.md reports for AI agents. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/JuneYaooo/rea-video?style=social)
 
 #### Audio / Music / Voice Generation
 
@@ -1435,6 +1436,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [VoxtMini](https://github.com/hehehai/VoxtMini) - Local macOS Apple Silicon voice input app using on-device speech and language models (MLX) to transcribe, translate, and rewrite text at the cursor in any app. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/hehehai/VoxtMini?style=social)
 - [Anarlog](https://github.com/fastrepl/anarlog) - Local-first, bot-free AI meeting notepad built in Rust and GPUI with local SQLite storage and bring-your-own-key model support. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/fastrepl/anarlog?style=social)
 - [OpenWhispr](https://github.com/OpenWhispr/openwhispr) - Cross-platform voice-to-text dictation desktop app supporting local Parakeet and Whisper models alongside BYOK cloud providers. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/OpenWhispr/openwhispr?style=social)
+- [LearnHarness](https://github.com/amosblomqvist/learnharness) - Learning assistant that uses agents to plan lessons, adapt practice, and maintain a local knowledge graph. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/amosblomqvist/learnharness?style=social)
+- [Koharu](https://github.com/koharu-rs/koharu) - Manga translation application combining detection, OCR, inpainting, and language models. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/koharu-rs/koharu?style=social)
 
 #### Agent & Voice Infrastructure
 
@@ -1652,6 +1655,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Projects to Land an AI Job](https://github.com/landedjobs/projects-to-land-an-ai-job) - 12 in-depth AI engineering project briefs with staged milestones, evals, and deploy steps. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/landedjobs/projects-to-land-an-ai-job?style=social)
 - [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) - Go-to subreddit for local/open-source LLM topics.
 - [Tiny ML Lab](https://github.com/RishabhPande/tiny-ml-lab) - NumPy-only ML workbooks with reference implementations, numerical tests and deliberately failing examples for studying algorithm limits. ![GitHub stars](https://img.shields.io/github/stars/RishabhPande/tiny-ml-lab?style=social)
+- [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) - Course on building AI agents with lessons and Python and .NET examples. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/microsoft/ai-agents-for-beginners?style=social)
+- [Learn Harness Engineering](https://github.com/walkinglabs/learn-harness-engineering) - Project-based course on environments, state, verification, and control for AI coding agents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/walkinglabs/learn-harness-engineering?style=social)
 
 #### Courses & Interactive Playgrounds
 
