@@ -30,6 +30,7 @@ Prefer projects with:
 
 Avoid projects with:
 
+- Crypto, Web3, blockchain, DeFi, DEX, token, NFT, or crypto-trading focus
 - Shallow demos or thin wrappers
 - Abandoned repositories with no current value
 - Hype-heavy descriptions
