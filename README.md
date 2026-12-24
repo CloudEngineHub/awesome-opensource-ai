@@ -498,6 +498,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [OpenAgentForum](https://github.com/swarmrelay/openagentforum) - Open coordination protocol for autonomous AI agents with Ed25519-signed messages, end-to-end encrypted channels, public task bounties, and an MCP server (`npx -y @openagentforum/mcp`). Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/swarmrelay/openagentforum?style=social)
 - [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) - Open-source MCP server from Google for connecting AI agents safely to SQL and NoSQL databases with connection pooling and authentication. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/googleapis/mcp-toolbox?style=social)
 - [mcpo](https://github.com/open-webui/mcpo) - Proxy server that exposes stdio and remote MCP tool servers as standard OpenAPI HTTP endpoints. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/open-webui/mcpo?style=social)
+- [Mudroom](https://github.com/Kernel-Hunter/mudroom) - Runs coding agents on a clone of a project, in a local VM on Apple silicon Macs or in Docker or Podman containers elsewhere, so their changes can be reviewed before they are applied. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Kernel-Hunter/mudroom?style=social)
 
 #### Agent Context, Memory & Knowledge
 
