@@ -8,8 +8,10 @@
 
 Curated open-source artificial intelligence models, libraries, infrastructure, and developer tools.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Follow @opensrc_ai on X](https://img.shields.io/badge/Follow-%40opensrc__ai-000000?logo=x&logoColor=white)](https://x.com/opensrc_ai)
+<p>
+  <a href="https://trustopensourcealternative.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://trustopensourcealternative.com/badge/ribbon-dark.svg"><img src="https://trustopensourcealternative.com/badge/ribbon.svg" alt="Featured on TrustOpenSourceAlternative" height="26" align="absmiddle"></picture></a>&nbsp;
+  <a href="https://x.com/opensrc_ai"><img src="https://img.shields.io/badge/Follow-%40opensrc__ai-000000?logo=x&logoColor=white" alt="Follow @opensrc_ai on X" align="absmiddle"></a>
+</p>
 
 <a href="https://svgdiagram.ai"><img src="assets/svgdiagram-logo.svg" alt="svgdiagram.ai" width="40" height="28" align="absmiddle"></a>&nbsp;
 <a href="https://svgdiagram.ai"><b>svgdiagram.ai</b></a> <sub>· Turn your notes into clean, editable SVG diagrams</sub>
