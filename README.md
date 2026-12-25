@@ -1,27 +1,31 @@
 <div align="center">
 
-<img src="assets/osai.png" alt="Awesome Open Source AI" width="120" />
-
-
+<img src="assets/osai.png" alt="Awesome Open Source AI" width="108" />
 
 # Awesome Open Source AI
 
 Curated open-source artificial intelligence models, libraries, infrastructure, and developer tools.
 
 <p>
-  <a href="https://trustopensourcealternative.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://trustopensourcealternative.com/badge/ribbon-dark.svg"><img src="https://trustopensourcealternative.com/badge/ribbon.svg" alt="Featured on TrustOpenSourceAlternative" height="26" align="absmiddle"></picture></a>&nbsp;
-  <a href="https://x.com/opensrc_ai"><img src="https://img.shields.io/badge/Follow-%40opensrc__ai-000000?logo=x&logoColor=white" alt="Follow @opensrc_ai on X" align="absmiddle"></a>
+  <a href="https://awesomeosai.com"><b>Website</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://x.com/opensrc_ai"><b>@opensrc_ai</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#contributing"><b>Contributing</b></a>
 </p>
-
-<a href="https://svgdiagram.ai"><img src="assets/svgdiagram-logo.svg" alt="svgdiagram.ai" width="40" height="28" align="absmiddle"></a>&nbsp;
-<a href="https://svgdiagram.ai"><b>svgdiagram.ai</b></a> <sub>· Turn your notes into clean, editable SVG diagrams</sub>
 
 </div>
 
 ---
+
 <div align="center">
 
-**[Contributing](#contributing)**
+<sub>Sponsored by</sub>
+
+<p>
+  <a href="https://svgdiagram.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sponsor-svgdiagram-dark.svg"><img src="assets/sponsor-svgdiagram-light.svg" alt="svgdiagram.ai — Turn notes into clean, editable SVG diagrams" width="370" height="84"></picture></a>&nbsp;&nbsp;
+  <a href="https://trustopensourcealternative.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sponsor-tosa-dark.svg"><img src="assets/sponsor-tosa-light.svg" alt="TrustOpenSourceAlternative — Audited OSS alternatives, zero paywall traps" width="370" height="84"></picture></a>
+</p>
 
 </div>
 
