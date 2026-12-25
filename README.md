@@ -501,6 +501,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) - Open-source MCP server from Google for connecting AI agents safely to SQL and NoSQL databases with connection pooling and authentication. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/googleapis/mcp-toolbox?style=social)
 - [mcpo](https://github.com/open-webui/mcpo) - Proxy server that exposes stdio and remote MCP tool servers as standard OpenAPI HTTP endpoints. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/open-webui/mcpo?style=social)
 - [Mudroom](https://github.com/Kernel-Hunter/mudroom) - Runs coding agents on a clone of a project, in a local VM on Apple silicon Macs or in Docker or Podman containers elsewhere, so their changes can be reviewed before they are applied. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Kernel-Hunter/mudroom?style=social)
+- [MCP Swift SDK](https://github.com/modelcontextprotocol/swift-sdk) - Swift SDK for building Model Context Protocol clients and servers. MIT and Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/modelcontextprotocol/swift-sdk?style=social)
 
 #### Agent Context, Memory & Knowledge
 
@@ -770,6 +771,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [CocoIndex](https://github.com/cocoindex-io/cocoindex) - Incremental data transformation engine for AI pipelines with built-in chunking, embedding, and source connectors that recomputes only the inputs that changed. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/cocoindex-io/cocoindex?style=social)
 - [ApeRAG](https://github.com/apecloud/ApeRAG) - Self-hosted Apache-2.0 GraphRAG and hybrid retrieval knowledge base (open-source core of [ApeMind](https://apemind.ai/)) combining vector, full-text, entity-normalized knowledge graph, summary, and vision indexing with MinerU document parsing and a built-in MCP server. ![GitHub stars](https://img.shields.io/github/stars/apecloud/ApeRAG?style=social)
 - [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Document parser using vision models to extract Markdown, tables and schema-typed fields with page and bounding-box citations. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/arpitpatel25/ReadAnyDoc?style=social)
+- [ChunkHound](https://github.com/chunkhound/chunkhound) - Indexes code and provides search and research tools for coding agents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/chunkhound/chunkhound?style=social)
 
 #### Knowledge Graphs for RAG
 
@@ -1251,6 +1253,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [skrl](https://github.com/Toni-SM/skrl) - Modular reinforcement learning library implemented in PyTorch, JAX, and NVIDIA Warp with support for Gymnasium, NVIDIA Isaac Lab, MuJoCo Playground, and other environments. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Toni-SM/skrl?style=social)
 - [Finetrainers](https://github.com/huggingface/finetrainers) - Scalable and memory-optimized training of diffusion models from Hugging Face. Supports LoRA and full fine-tuning for video and image generation models. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/huggingface/finetrainers?style=social)
 - [OpenSpiel](https://github.com/google-deepmind/open_spiel) - Collection of environments and algorithms for research in general reinforcement learning and search/planning in games from Google DeepMind. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/google-deepmind/open_spiel?style=social)
+- [OhMyGame](https://github.com/WhiteTowerAI/ohmygame) - Desktop studio for creating games with AI-assisted editing and a game canvas. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/WhiteTowerAI/ohmygame?style=social)
 
 #### Finance & Quantitative AI
 
@@ -1615,6 +1618,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Fern](https://github.com/fern-api/fern) - Open-source SDK generator for REST APIs. Generate type-safe API clients in TypeScript, Python, Go, Java, and more from OpenAPI specs. Powers SDKs for companies like OpenAI, Anthropic, and Cloudflare. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/fern-api/fern?style=social)
 - [Cortex](https://github.com/cortex-docs/cortex) - Generates typed SDKs, API documentation, and MCP servers from OpenAPI, AsyncAPI, GraphQL, Protocol Buffer, OpenRPC, and Markdown sources. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/cortex-docs/cortex?style=social)
 - [Spectrum](https://github.com/photon-hq/spectrum-ts) - TypeScript framework that runs an agent over iMessage, WhatsApp Business, Telegram, Slack, and the terminal through one message loop, with hosted Spectrum Cloud or a local iMessage database. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/photon-hq/spectrum-ts?style=social)
+- [designlang](https://github.com/Manavarya09/design-extract) - Extracts website design tokens and exposes them to AI development tools through an MCP server. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Manavarya09/design-extract?style=social)
 
 #### Testing & Debugging Tools
 
@@ -1687,6 +1691,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Hugging Face Transformers Notebooks](https://github.com/huggingface/notebooks) - Run Transformers, Datasets, and more in Colab. ![GitHub stars](https://img.shields.io/github/stars/huggingface/notebooks?style=social)
 - [TensorFlow Tutorials](https://github.com/tensorflow/docs) - Official guides for beginners to advanced users. ![GitHub stars](https://img.shields.io/github/stars/tensorflow/docs?style=social)
 - [AI Engineer Portfolio Projects](https://github.com/landedjobs/ai-engineer-portfolio-projects) - 85 buildable AI engineering project briefs grouped by theme (RAG, agents, evals, fine-tuning, multimodal), each with difficulty, skills shown, and reference resources. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/landedjobs/ai-engineer-portfolio-projects?style=social)
+- [A2A Samples](https://github.com/a2aproject/a2a-samples) - Runnable examples of agents and clients using the Agent2Agent protocol. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/a2aproject/a2a-samples?style=social)
 
 #### Curated Resource Lists
 
